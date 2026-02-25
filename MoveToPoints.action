@@ -1,0 +1,13 @@
+# ===== GOAL =====
+geometry_msgs/Point[] points
+float32 tolerance
+
+---
+# ===== RESULT =====
+bool success
+string message
+
+---
+# ===== FEEDBACK =====
+int32 current_point_index
+geometry_msgs/Point current_position
